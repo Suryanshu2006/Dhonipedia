@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => {
                 item.style.transform = 'translateX(10px)';
             }, 100);
-            
+
             // Optionally could expand for more details if needed
         });
     });
